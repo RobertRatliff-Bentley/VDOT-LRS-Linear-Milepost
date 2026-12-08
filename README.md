@@ -1,8 +1,12 @@
-﻿# VDOT LRS Linear Milepost
+# VDOT LRS Linear Milepost
 
 A MicroStation 2026 / OpenRoads Designer 2025 tool that draws VDOT LRS events.
 
 It reads VDOT's public **LRS Route Master** REST service. You choose a jurisdiction and a route from searchable drop-downs, then pick the From and To measures on the route in the drawing. A **Draw it?** bar then lets you create the event along the route centreline. The event gets LRS metadata (an Item Type), labels, start/stop markers and milepost signs. **Delete created** removes everything the tool placed, after asking for confirmation inside the dialog.
+
+## Demo
+
+https://github.com/user-attachments/assets/d2907ad1-a6a7-4015-94cd-7d67d8aff0cf
 
 There are two editions with the same dialog and behaviour:
 
