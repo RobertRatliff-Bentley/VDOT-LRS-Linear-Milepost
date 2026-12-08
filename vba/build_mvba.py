@@ -2,7 +2,7 @@
 
 Needs a running MicroStation (it uses MicroStation's own VBA editor through COM):
 
-    python build_mvba.py <work.mvba> --shell <any existing .mvba> [--with-selftest]
+    python build_mvba.py <work.mvba> --shell <any existing .mvba>
     python build_mvba.py --compact <work.mvba> <VDOT_LRS_Linear_Milepost.mvba>
 
 MicroStation's VBA editor cannot create a project through automation, so the first form
@@ -36,7 +36,6 @@ MODULES = [
     ("clsLrsPickTool", CLASS, "clsLrsPickTool.cls"),
     ("frmLrsEvent", FORM, "frmLrsEvent.frm.txt"),
 ]
-SELFTEST = ("modLrsSelfTest", STANDARD, "modLrsSelfTest.bas")
 
 FORM_CONTROLS = [
     ("Forms.Image.1", "imgLogo"),
@@ -134,7 +133,7 @@ def main():
         compact(os.path.abspath(sys.argv[2]), os.path.abspath(sys.argv[3]))
         return
     output = os.path.abspath(sys.argv[1])
-    modules = MODULES + ([SELFTEST] if "--with-selftest" in sys.argv else [])
+    modules = MODULES
     app = win32com.client.GetActiveObject("MicroStationDGN.Application")
     vbe = app.VBE
 

@@ -16,7 +16,7 @@ Option Explicit
 
 Public Const APP_TITLE As String = "VDOT LRS Linear Milepost"
 Public Const APP_AUTHOR As String = "Robert Ratliff"
-Public Const BUILD_DATE As String = "2026-11-25"
+Public Const BUILD_DATE As String = "2026-12-08"
 
 Public Const SERVICE_URL As String = "https://services.arcgis.com/p5v98VHDX9Atv3l7/arcgis/rest/services/LRS_Route_Master/FeatureServer/0"
 Public Const STATEWIDE_LABEL As String = "Statewide routes (Interstate, US, VA)"
