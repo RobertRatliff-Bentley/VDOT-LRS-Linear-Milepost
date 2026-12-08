@@ -39,7 +39,6 @@ python -m pip download PyQt5==5.15.10 PyQt5-Qt5==5.15.2 --only-binary=:all: --pl
 ```
 package/VDOT_LRS_Linear_Milepost/   what ships: tool (.py, .mvba), installer, README, notices
 vba/                                VBA sources and build_mvba.py (builds the .mvba from MicroStation over COM)
-tests/lrs_mstn_selftest.py          in-MicroStation self-test (PYTHON LOAD it on a scratch DGN)
 ```
 
 ## Notes
