@@ -201,7 +201,7 @@ Private Sub BuildLayout()
     End If
     On Error GoTo 0
 
-    AddLabel "LRS Event " & ChrW$(&H2192) & " Alignment", 126, 6, 170, 20, "title", 14, True
+    AddLabel "LRS Event " & ChrW$(&H2192) & " Milepost", 126, 6, 170, 20, "title", 14, True
     AddLabel "VDOT LRS Route Master" & dot & "MicroStation", 126, 27, 170, 11, "muted"
     AddLabel "Created by " & APP_AUTHOR & dot & "Build " & BUILD_DATE, 126, 38, 170, 11, "muted"
     Set lblStatus = AddLabel("CONNECTING", 300, 9, 78, 13, "status", 7, True)

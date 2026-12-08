@@ -1721,7 +1721,7 @@ if HAVE_QT:
             header.addWidget(self._logo(), 0, Qt.AlignTop)
             titles = QVBoxLayout()
             titles.setSpacing(1)
-            titles.addWidget(self._label("LRS Event \u2192 Alignment", "title"))
+            titles.addWidget(self._label("LRS Event \u2192 Milepost", "title"))
             titles.addWidget(self._label("VDOT LRS Route Master  \u00b7  MicroStation", "subtitle"))
             titles.addWidget(self._label(
                 f"Created by {APP_AUTHOR}  \u00b7  Build {BUILD_DATE}", "subtitle"))
